@@ -1,0 +1,11 @@
+site_name: Time Manager Backend Report
+site_description: Отчёт по лабораторной работе. Финальная версия backend-проекта тайм-менеджера на FastAPI.
+theme:
+  name: mkdocs
+nav:
+  - Главная: index.md
+  - Эндпоинты: endpoints.md
+  - Модели: models.md
+  - База данных: database.md
+  - Практики: practices.md
+docs_dir: docs
